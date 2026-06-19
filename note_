@@ -1,0 +1,29 @@
+images
+object-fit:cover contain shrink it to its real size
+object-position:left/right
+voi_d elememts
+<link> linking css
+<img> adding image
+<input type= text ---gives text boxes
+        type = checkbox
+        DISPLAY PROPERTY
+        paragraph is a block element
+        takes up entire line        
+        inline block elemnt takes up space that much s neeeded
+        inline element -- like we do operations strong
+div is like a container
+block is an element that takes up entire line in a cointainer4
+nested layoutss
+horizontal layout side by side
+vertical layout up down 
+CSS GRID
+display:grid;
+grid-template-columns:200px 1fr
+flexbox
+flexible box it takes up space as much neeeded
+position-fixed it is used for sidebars and headers as they remail fix even when the page moves
+but position absolute also moves along the page
+the elements wriiten below ussually appear above of the elements wriiten abover
+there is a concept of z-index as well like say if an elementhas z-index 1 and other has z-index 2 so more the z-index it will appear ab0bve the element with lower z-index
+default z-index value is 0 
+if position absolute is written inside position relative then the position absolute eklement will move releative to the position relatibe element
